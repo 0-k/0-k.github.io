@@ -36,6 +36,7 @@ header_pages:
   - blog.md
   - contact.md
   - research.md
+  - projects.md
   - scratch.md
 
 # Files kept in the repository but not published on the site
