@@ -8,7 +8,7 @@ description: "Datenschutzerklärung für www.martinklein.co, report.berlin und d
 
 *English version: [Privacy Policy](/privacy/)*
 
-Kurz gesagt: Diese Seiten setzen keine Cookies, zeigen keine Werbung und haben keine Kontaktformulare oder Konten. Daten fließen nur dort, wo es technisch nötig ist oder wo es unten steht.
+Kurz gesagt: Diese Seiten setzen keine Cookies, zählen Besuche nur mit cookieloser Reichweitenmessung, zeigen keine Werbung und haben keine Kontaktformulare oder Konten. Daten fließen nur dort, wo es technisch nötig ist oder wo es unten steht.
 
 Diese Erklärung gilt für:
 
@@ -33,9 +33,9 @@ Beim Aufruf einer Seite verarbeitet der Anbieter technisch notwendige Daten in S
 
 Dabei können Daten in die USA übermittelt werden. GitHub und Netlify sind nach dem EU-US Data Privacy Framework zertifiziert, für das ein Angemessenheitsbeschluss der EU-Kommission besteht (Art. 45 DSGVO), und nutzen ergänzend die Standardvertragsklauseln der EU-Kommission. Näheres: [Datenschutzerklärung von GitHub](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement), [Datenschutzerklärung von Netlify](https://www.netlify.com/privacy/).
 
-## Reichweitenmessung auf www.martinklein.co (Fathom)
+## Reichweitenmessung (Fathom)
 
-Diese Website (nicht report.berlin und nicht die Tempelhofer-Feld-Vorhersage) zählt Besuche mit Fathom Analytics. Fathom setzt keine Cookies, speichert nichts auf deinem Gerät und bildet keine Profile. Nach Angaben von Fathom wird deine IP-Adresse nur kurz verarbeitet, um Besuche zu unterscheiden, und nicht in identifizierbarer Form gespeichert; ich sehe nur zusammengefasste Zahlen wie Seitenaufrufe und verweisende Seiten. Das Skript wird von Fathoms Servern (cdn.usefathom.com) geladen, die dabei deine IP-Adresse erhalten. Anbieter ist die Conva Ventures Inc., Kanada; für Kanada besteht ein Angemessenheitsbeschluss der EU-Kommission. Rechtsgrundlage ist mein berechtigtes Interesse daran, zu verstehen, welche Seiten gelesen werden (Art. 6 Abs. 1 Buchst. f DSGVO). Näheres: [Datenschutzseite von Fathom](https://usefathom.com/privacy).
+Alle oben genannten Seiten sowie die Currywurst- und Spielplatzkarten zählen Besuche mit Fathom Analytics. Fathom setzt keine Cookies, speichert nichts auf deinem Gerät und bildet keine Profile. Nach Angaben von Fathom wird deine IP-Adresse nur kurz verarbeitet, um Besuche zu unterscheiden, und nicht in identifizierbarer Form gespeichert; ich sehe nur zusammengefasste Zahlen wie Seitenaufrufe und verweisende Seiten. Das Skript wird von Fathoms Servern (cdn.usefathom.com) geladen, die dabei deine IP-Adresse erhalten. Anbieter ist die Conva Ventures Inc., Kanada; für Kanada besteht ein Angemessenheitsbeschluss der EU-Kommission. Rechtsgrundlage ist mein berechtigtes Interesse daran, zu verstehen, welche Seiten gelesen werden (Art. 6 Abs. 1 Buchst. f DSGVO). Näheres: [Datenschutzseite von Fathom](https://usefathom.com/privacy).
 
 ## Inhalte Dritter auf einzelnen Seiten von www.martinklein.co
 
@@ -49,11 +49,11 @@ Rechtsgrundlage ist mein berechtigtes Interesse an der Darstellung interaktiver 
 
 ## report.berlin
 
-report.berlin lädt nichts von Dritten: Schriften und Skripte kommen von der Seite selbst. Wenn du die Sprache wechselst, merkt sich dein Browser die Wahl im lokalen Speicher (Eintrag `lang`, Wert `de` oder `en`). Der Eintrag wird an niemanden übertragen und lässt sich in den Browsereinstellungen löschen. Die Speicherung ist für die von dir gewünschte Funktion erforderlich (§ 25 Abs. 2 Nr. 2 TDDDG). Links zu den aufgeführten Stellen (Ordnungsamt, BVG und andere) übertragen erst beim Anklicken Daten.
+Abgesehen von Fathom (siehe oben) lädt report.berlin nichts von Dritten: Schriften und Skripte kommen von der Seite selbst. Wenn du die Sprache wechselst, merkt sich dein Browser die Wahl im lokalen Speicher (Eintrag `lang`, Wert `de` oder `en`). Der Eintrag wird an niemanden übertragen und lässt sich in den Browsereinstellungen löschen. Die Speicherung ist für die von dir gewünschte Funktion erforderlich (§ 25 Abs. 2 Nr. 2 TDDDG). Links zu den aufgeführten Stellen (Ordnungsamt, BVG und andere) übertragen erst beim Anklicken Daten.
 
 ## Tempelhofer-Feld-Vorhersage
 
-Die Vorhersage lädt in deinem Browser nichts von Dritten: Die Schriften liegen auf der Seite selbst, und die Wetter- und Luftqualitätsdaten holt die seiteneigene Serverfunktion bei Open-Meteo ab, sodass Open-Meteo deine IP-Adresse nicht erhält. Die zuletzt gewählte Aktivität wird im lokalen Speicher deines Browsers gemerkt (Eintrag `thf.activity`). Der Eintrag wird an niemanden übertragen und lässt sich in den Browsereinstellungen löschen (§ 25 Abs. 2 Nr. 2 TDDDG).
+Abgesehen von Fathom (siehe oben) lädt die Vorhersage in deinem Browser nichts von Dritten: Die Schriften liegen auf der Seite selbst, und die Wetter- und Luftqualitätsdaten holt die seiteneigene Serverfunktion bei Open-Meteo ab, sodass Open-Meteo deine IP-Adresse nicht erhält. Die zuletzt gewählte Aktivität wird im lokalen Speicher deines Browsers gemerkt (Eintrag `thf.activity`). Der Eintrag wird an niemanden übertragen und lässt sich in den Browsereinstellungen löschen (§ 25 Abs. 2 Nr. 2 TDDDG).
 
 ## E-Mail
 

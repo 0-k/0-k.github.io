@@ -7,7 +7,7 @@ description: "Privacy policy of www.martinklein.co, report.berlin and the Tempel
 
 *Deutsche Fassung: [Datenschutzerklärung](/datenschutz/)*
 
-In short: these sites set no cookies, show no ads and have no contact forms or accounts. Data only flows where it is technically necessary or where it is listed below.
+In short: these sites set no cookies, count visits only with cookieless analytics, show no ads and have no contact forms or accounts. Data only flows where it is technically necessary or where it is listed below.
 
 This policy covers:
 
@@ -32,9 +32,9 @@ When you open a page, the host processes technically necessary data in server lo
 
 Data may be transferred to the USA in the process. GitHub and Netlify are both certified under the EU-US Data Privacy Framework, for which the EU Commission has issued an adequacy decision (Art. 45 GDPR), and also use the EU Commission's standard contractual clauses. Details: [GitHub privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement), [Netlify privacy statement](https://www.netlify.com/privacy/).
 
-## Analytics on www.martinklein.co (Fathom)
+## Analytics (Fathom)
 
-This website (not report.berlin or the Tempelhofer Feld forecast) uses Fathom Analytics to count visits. Fathom sets no cookies, stores nothing on your device and does not build profiles. According to Fathom, your IP address is only processed briefly to tell visits apart and is not stored in identifiable form; I only see aggregated numbers such as page views and referring sites. The script is loaded from Fathom's servers (cdn.usefathom.com), which sees your IP address when it is loaded. Fathom is provided by Conva Ventures Inc., Canada; the EU Commission has issued an adequacy decision for Canada. The legal basis is my legitimate interest in understanding which pages are read (Art. 6 (1) (f) GDPR). Details: [Fathom's privacy page](https://usefathom.com/privacy).
+All sites listed above, and the Currywurst and playground maps, use Fathom Analytics to count visits. Fathom sets no cookies, stores nothing on your device and does not build profiles. According to Fathom, your IP address is only processed briefly to tell visits apart and is not stored in identifiable form; I only see aggregated numbers such as page views and referring sites. The script is loaded from Fathom's servers (cdn.usefathom.com), which sees your IP address when it is loaded. Fathom is provided by Conva Ventures Inc., Canada; the EU Commission has issued an adequacy decision for Canada. The legal basis is my legitimate interest in understanding which pages are read (Art. 6 (1) (f) GDPR). Details: [Fathom's privacy page](https://usefathom.com/privacy).
 
 ## Third-party content on individual pages of www.martinklein.co
 
@@ -48,11 +48,11 @@ The legal basis is my legitimate interest in showing interactive maps and formul
 
 ## report.berlin
 
-report.berlin loads nothing from third parties: fonts and scripts come from the site itself. When you switch the language, your browser remembers the choice in its local storage (entry `lang`, value `de` or `en`). It is not sent to anyone and can be deleted in your browser settings. Storing it is necessary for the function you asked for (§ 25 (2) no. 2 TDDDG). Links to the services listed (Ordnungsamt, BVG and others) only transfer data once you click them.
+Apart from Fathom (see above), report.berlin loads nothing from third parties: fonts and scripts come from the site itself. When you switch the language, your browser remembers the choice in its local storage (entry `lang`, value `de` or `en`). It is not sent to anyone and can be deleted in your browser settings. Storing it is necessary for the function you asked for (§ 25 (2) no. 2 TDDDG). Links to the services listed (Ordnungsamt, BVG and others) only transfer data once you click them.
 
 ## Tempelhofer Feld forecast
 
-The forecast loads nothing from third parties in your browser: fonts are self-hosted, and the weather and air-quality data are fetched by the site's own server function from Open-Meteo, so Open-Meteo does not see your IP address. The activity you last selected is kept in your browser's local storage (entry `thf.activity`). It is not sent to anyone and can be deleted in your browser settings (§ 25 (2) no. 2 TDDDG).
+Apart from Fathom (see above), the forecast loads nothing from third parties in your browser: fonts are self-hosted, and the weather and air-quality data are fetched by the site's own server function from Open-Meteo, so Open-Meteo does not see your IP address. The activity you last selected is kept in your browser's local storage (entry `thf.activity`). It is not sent to anyone and can be deleted in your browser settings (§ 25 (2) no. 2 TDDDG).
 
 ## Email
 
