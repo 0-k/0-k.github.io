@@ -8,9 +8,13 @@ permalink: /blog/
 
 <ul>
   {% for post in site.posts %}
+    {% unless post.archived %}
     <li>
       <h2><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h2>
       {{ post.excerpt }}
     </li>
+    {% endunless %}
   {% endfor %}
 </ul>
+
+<p><a href="{{ "/blog/archive/" | relative_url }}">Older posts in the archive</a></p>

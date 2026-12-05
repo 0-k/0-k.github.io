@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Interviewing GPT-3 - On science
+archived: true
 tags: tech gpt interview
 ---
 

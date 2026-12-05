@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Shopify's API via GraphQL in Python"
+archived: true
 tags: python graphql shopify
 ---
 
