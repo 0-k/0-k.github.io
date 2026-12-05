@@ -2,50 +2,64 @@
 layout: page
 title: Privacy Policy
 permalink: /privacy/
-description: "Privacy policy of www.martinklein.co."
+description: "Privacy policy of www.martinklein.co, report.berlin and the Tempelhofer Feld forecast."
 ---
 
+*Deutsche Fassung: [Datenschutzerklärung](/datenschutz/)*
 
-<h1>Privacy Policy</h1>
-<p>Personal data (usually referred to just as "data" below) will only be processed by us to the extent necessary and for the purpose of providing a functional and user-friendly website, including its contents, and the services offered there.</p>
-<p>Per Art. 4 No. 1 of Regulation (EU) 2016/679, i.e. the General Data Protection Regulation (hereinafter referred to as the "GDPR"), "processing" refers to any operation or set of operations such as collection, recording, organization, structuring, storage, adaptation, alteration, retrieval, consultation, use, disclosure by transmission, dissemination, or otherwise making available, alignment, or combination, restriction, erasure, or destruction performed on personal data, whether by automated means or not.</p>
-<p>The following privacy policy is intended to inform you in particular about the type, scope, purpose, duration, and legal basis for the processing of such data either under our own control or in conjunction with others. We also inform you below about the third-party components we use to optimize our website and improve the user experience which may result in said third parties also processing data they collect and control.</p>
-<p>Our privacy policy is structured as follows:</p>
-<p>I. Information about us as controllers of your data<br>II. The rights of users and data subjects<br>III. Information about the data processing<br>IV. Hosting and third-party content</p>
-<h2>I. Information about us as controllers of your data</h2>
-<p>The party responsible for this website (the "controller") for purposes of data protection law is:</p>
-<p><span>Martin Klein</span>
-	<br><span>Email: hi@martinklein.co</span></p>
+In short: these sites set no cookies, show no ads and have no contact forms or accounts. Data only flows where it is technically necessary or where it is listed below.
 
+This policy covers:
 
-<h2>II. The rights of users and data subjects</h2>
-<p>With regard to the data processing to be described in more detail below, users and data subjects have the right</p>
-<ul type="disc">
-<li>to confirmation of whether data concerning them is being processed, information about the data being processed, further information about the nature of the data processing, and copies of the data (cf. also Art. 15 GDPR);</li>
-<li>to correct or complete incorrect or incomplete data (cf. also Art. 16 GDPR);</li>
-<li>to the immediate deletion of data concerning them (cf. also Art. 17 GDPR), or, alternatively, if further processing is necessary as stipulated in Art. 17 Para. 3 GDPR, to restrict said processing per Art. 18 GDPR;</li>
-<li>to receive copies of the data concerning them and/or provided by them and to have the same transmitted to other providers/controllers (cf. also Art. 20 GDPR);</li>
-<li>to file complaints with the supervisory authority if they believe that data concerning them is being processed by the controller in breach of data protection provisions (see also Art. 77 GDPR).</li>
-</ul>
-<p>In addition, the controller is obliged to inform all recipients to whom it discloses data of any such corrections, deletions, or restrictions placed on processing the same per Art. 16, 17 Para. 1, 18 GDPR. However, this obligation does not apply if such notification is impossible or involves a disproportionate effort. Nevertheless, users have a right to information about these recipients.</p>
-<p>Likewise, under Art. 21 GDPR, users and data subjects have the right to object to the controller's future processing of their data pursuant to Art. 6 Para. 1 lit. f) GDPR. In particular, an objection to data processing for the purpose of direct advertising is permissible.</p>
-<h2>III. Information about the data processing</h2>
-<p>Your data processed when using our website will be deleted or blocked as soon as the purpose for its storage ceases to apply, provided the deletion of the same is not in breach of any statutory storage obligations or unless otherwise stipulated below.</p>
+* this website, **www.martinklein.co**,
+* **report.berlin** at [www.martinklein.co/report.berlin/](/report.berlin/),
+* the **Tempelhofer Feld forecast** at [thfweather.netlify.app](https://thfweather.netlify.app).
 
-We want to process as little personal information as possible when you use our website. That's why we've chosen Fathom Analytics for our website analytics, which doesn't use cookies and complies with the GDPR, ePrivacy (including PECR), COPPA and CCPA. Using this privacy-friendly website analytics software, your IP address is only briefly processed, and we (running this website) have no way of identifying you. As per the CCPA, your personal information is de-identified. You can read more about this on [Fathom Analytics'](https://usefathom.com) website.
-The purpose of us using this software is to understand our website traffic in the most privacy-friendly way possible so that we can continually improve our website and business. The lawful basis as per the GDPR is "Article 6(1)(f); where our legitimate interests are to improve our website and business continually." As per the explanation, no personal data is stored over time.
+The [Currywurst](/curry/datenschutz.html) and [playground](/spielplatz/datenschutz.html) maps have their own privacy pages.
 
-<h2>IV. Hosting and third-party content</h2>
+## Controller
 
-This website is hosted on GitHub Pages (GitHub, Inc.). When you visit it, GitHub processes your IP address in server logs in order to deliver the pages.
+Martin Klein<br>
+<mark>[ADDRESS – c/o service]</mark><br>
+Germany<br>
+Email: [hi@martinklein.co](mailto:hi@martinklein.co)
 
-A few pages load resources directly from third-party servers. Your browser then connects to these servers, which necessarily transmits your IP address to them:
+## Hosting
 
-* The analytics script is loaded from Fathom's content delivery network (see above).
-* The blog post "LaTeX in Jekyll" loads the MathJax library from cdnjs (Cloudflare).
-* The interactive map in the blog post "Where are the batteries? The 2026 update" and the 2022 map linked from it load map tiles from OpenStreetMap.
-* The interactive map in the 2022 blog post "Where are the batteries?" loads map tiles from OpenStreetMap and libraries from jsDelivr, cdnjs (Cloudflare), BootstrapCDN and code.jquery.com.
+**www.martinklein.co and report.berlin** are hosted on GitHub Pages, a service of GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. **The Tempelhofer Feld forecast** is hosted on Netlify (Netlify, Inc., 101 2nd Street, San Francisco, CA 94105, USA).
 
-No cookies are set by this website. The lawful basis for embedding this content is Article 6(1)(f) GDPR; the legitimate interest is to display mathematical formulas and interactive maps.
+When you open a page, the host processes technically necessary data in server log files, in particular your IP address, date and time, the file requested, browser type and the referring page. This is needed to deliver the site and keep it secure. The legal basis is Art. 6 (1) (f) GDPR. I have no access to these log files and do not analyse them.
 
-<p><a href="https://www.ratgeberrecht.eu/leistungen/muster-datenschutzerklaerung.html" target="_blank" rel="noopener">Model Data Protection Statement</a> for <a href="https://www.ratgeberrecht.eu/" target="_blank">Anwaltskanzlei Weiß &amp; Partner</a></p>
+Data may be transferred to the USA in the process. GitHub and Netlify are both certified under the EU-US Data Privacy Framework, for which the EU Commission has issued an adequacy decision (Art. 45 GDPR), and also use the EU Commission's standard contractual clauses. Details: [GitHub privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement), [Netlify privacy statement](https://www.netlify.com/privacy/).
+
+## Analytics on www.martinklein.co (Fathom)
+
+This website (not report.berlin or the Tempelhofer Feld forecast) uses Fathom Analytics to count visits. Fathom sets no cookies, stores nothing on your device and does not build profiles. According to Fathom, your IP address is only processed briefly to tell visits apart and is not stored in identifiable form; I only see aggregated numbers such as page views and referring sites. The script is loaded from Fathom's servers (cdn.usefathom.com), which sees your IP address when it is loaded. Fathom is provided by Conva Ventures Inc., Canada; the EU Commission has issued an adequacy decision for Canada. The legal basis is my legitimate interest in understanding which pages are read (Art. 6 (1) (f) GDPR). Details: [Fathom's privacy page](https://usefathom.com/privacy).
+
+## Third-party content on individual pages of www.martinklein.co
+
+Some pages load content directly from other servers, which then receive your IP address:
+
+* The interactive battery maps (2022 and 2026) load map tiles from the OpenStreetMap Foundation (St John's Innovation Centre, Cowley Road, Cambridge, CB4 0WS, United Kingdom; adequacy decision for the UK). See the [OSMF privacy policy](https://osmfoundation.org/wiki/Privacy_Policy).
+* The original 2022 battery map (older version) also loads libraries from jsDelivr, cdnjs (Cloudflare), BootstrapCDN and code.jquery.com.
+* The post "LaTeX in Jekyll" loads MathJax from cdnjs (Cloudflare).
+
+The legal basis is my legitimate interest in showing interactive maps and formulas (Art. 6 (1) (f) GDPR).
+
+## report.berlin
+
+report.berlin loads nothing from third parties: fonts and scripts come from the site itself. When you switch the language, your browser remembers the choice in its local storage (entry `lang`, value `de` or `en`). It is not sent to anyone and can be deleted in your browser settings. Storing it is necessary for the function you asked for (§ 25 (2) no. 2 TDDDG). Links to the services listed (Ordnungsamt, BVG and others) only transfer data once you click them.
+
+## Tempelhofer Feld forecast
+
+The forecast loads nothing from third parties in your browser: fonts are self-hosted, and the weather and air-quality data are fetched by the site's own server function from Open-Meteo, so Open-Meteo does not see your IP address. The activity you last selected is kept in your browser's local storage (entry `thf.activity`). It is not sent to anyone and can be deleted in your browser settings (§ 25 (2) no. 2 TDDDG).
+
+## Email
+
+If you email me, I process the details you give in order to answer (Art. 6 (1) (f) GDPR). The message is deleted once the matter is settled and no retention duties apply.
+
+## Your rights
+
+You have the right of access (Art. 15 GDPR), rectification (Art. 16), erasure (Art. 17), restriction of processing (Art. 18) and data portability (Art. 20). You can object to processing based on legitimate interests (Art. 21). You can also complain to a data protection supervisory authority, for example the [Berlin Commissioner for Data Protection and Freedom of Information](https://www.datenschutz-berlin.de/).
+
+Last updated: December 2026
