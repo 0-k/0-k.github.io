@@ -2,6 +2,7 @@
 layout: page
 title: CONTACT
 permalink: /contact/
+description: "How to contact Martin Klein: email, LinkedIn and GitHub."
 ---
 
 # Contact

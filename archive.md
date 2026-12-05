@@ -2,6 +2,7 @@
 layout: page
 title: Archive
 permalink: /blog/archive/
+description: "Older blog posts by Martin Klein, kept for reference."
 ---
 
 <h1>Archive</h1>

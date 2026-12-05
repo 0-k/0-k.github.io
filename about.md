@@ -2,6 +2,7 @@
 layout: page
 title: ABOUT
 permalink: /about/
+description: "About Martin Klein: energy system modeller working on long-term electricity grid planning in Berlin, PhD in energy systems analysis."
 ---
 
 # Hello World! Thanks for visiting my site! 

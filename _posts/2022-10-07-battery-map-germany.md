@@ -6,6 +6,7 @@ image:
   path: /data/preview/battery-map-germany.jpg
   height: 553
   width: 700
+description: "A 2022 map of all large battery projects in Germany (1 MW and more), from the Marktstammdatenregister: almost 1 GW, mostly li-ion."
 ---
 
 *Update: there is a [2026 version of this map](/2026/11/10/battery-map-germany-update.html).*

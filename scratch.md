@@ -2,6 +2,7 @@
 layout: page
 title: SCRATCH
 permalink: /scratch/
+description: "Analog photos manipulated with coloured ink, by Martin Klein."
 ---
 
 # Scratch images

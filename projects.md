@@ -2,6 +2,7 @@
 layout: page
 title: PROJECTS
 permalink: /projects/
+description: "Side projects about Berlin by Martin Klein: the best Currywurst stands and playgrounds, Tempelhofer Feld weather and where to report problems."
 ---
 
 # Projects
