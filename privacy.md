@@ -2,6 +2,7 @@
 layout: page
 title: Privacy Policy
 permalink: /privacy/
+description: "Privacy policy of www.martinklein.co."
 ---
 
 

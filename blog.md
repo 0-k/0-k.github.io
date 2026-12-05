@@ -2,6 +2,7 @@
 layout: page
 title: BLOG
 permalink: /blog/
+description: "Blog posts by Martin Klein on energy systems, batteries in Germany, Python, data and the web."
 ---
 
 <h1>Latest Posts</h1>

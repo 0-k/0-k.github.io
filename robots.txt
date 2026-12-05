@@ -1,0 +1,12 @@
+---
+layout: null
+sitemap: false
+---
+User-agent: *
+Allow: /
+
+Sitemap: {{ "/sitemap.xml" | absolute_url }}
+# Side projects published from their own repositories into subfolders
+Sitemap: {{ "/curry/sitemap.xml" | absolute_url }}
+Sitemap: {{ "/spielplatz/sitemap.xml" | absolute_url }}
+Sitemap: {{ "/report.berlin/sitemap.xml" | absolute_url }}

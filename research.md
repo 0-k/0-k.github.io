@@ -2,6 +2,7 @@
 layout: page
 title: RESEARCH
 permalink: /research/
+description: "Research by Martin Klein: agent-based modelling of electricity markets and the transition to net-zero energy systems."
 ---
 
 # Research

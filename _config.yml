@@ -22,6 +22,26 @@ url: https://www.martinklein.co # the base hostname & protocol for your site, e.
 linkedin_username: martin-klein-
 github_username:  0-k
 
+# SEO (jekyll-seo-tag, via {%- seo -%} in _includes/head.html)
+lang: en
+locale: en_US
+author: Martin Klein
+social:
+  name: Martin Klein
+  links:
+    - https://github.com/0-k
+    - https://www.linkedin.com/in/martin-klein-
+# Preview image for link cards on pages that set none of their own
+defaults:
+  - scope:
+      path: ""
+    values:
+      image: /data/querformat/58_1k.jpg
+  - scope:
+      path: "googlebcd0a4a54b49e253.html"
+    values:
+      sitemap: false
+
 
 # Build settings
 markdown: kramdown
